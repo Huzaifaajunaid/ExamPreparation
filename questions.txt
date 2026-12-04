@@ -1,0 +1,56 @@
+// Hard Question 2: 2D Char Array + Pointers + String Manipulation (Bina <string.h> Ke)
+// Scenario: FAST Portal Username Security Auditor
+// FAST ke IT department ko n student usernames ko audit karna hai taake kamzor ya palindrome IDs ki pehchan ki ja sake—lekin <string.h> library use karna mana hai.
+
+// Requirements:
+// main() mein user se n (max 10) usernames input lein aur ek 2D character array char users[10][30] mein store karein (e.g., "madam", "ali2026", "level1").
+
+// int checkPalindrome(char *str):
+
+// Sirf two-pointer approach (char *start, char *end) use karke check karein ke string palindrome hai ya nahi.
+
+// Agar palindrome ho to 1 return kare, warna 0.
+
+// void countVowelsAndDigits(char *str, int *vCount, int *dCount):
+
+// Pointer traversal (*str != '\0') ke zariye string mein total vowels (a, e, i, o, u — small aur capital dono) aur total digits ('0' se '9') count karke pass-by-reference se main() ko wapas bheje.
+
+// main() mein har username ke samne uska Palindrome Status (Yes / No), Vowels Count, aur Digits Count print karein.
+
+// Hard Question 3: Recursion + Structures + Arrays
+// Scenario: E-Commerce Order & Cart Recursion Engine
+// Ek shopping cart system banana hai jisme n items ka record struct mein store ho, aur total bill aur sab se mehnga item bina kisi loop (for/while) ke, sirf Recursion se nikala jaye.
+
+// Requirements:
+// Ek struct Item banayein jisme char name[25];, int qty;, aur float unitPrice; ho.
+
+// main() mein user se n (max 10) items ka data array struct Item cart[10] mein input lein (yahan input ke liye loop lagaya ja sakta hai).
+
+// float recursiveTotalBill(struct Item cart[], int n):
+
+// Recursion ke zariye saare n items ka total bill (qty * unitPrice ka sum) calculate karke return kare.
+
+// float recursiveMaxItemPrice(struct Item cart[], int n):
+
+// Recursion ke zariye cart mein maujood sab se mehngi single unit price (unitPrice) dhoond kar return kare.
+
+// main() mein dono recursive functions call karke Grand Total Bill aur Highest Unit Price print karein.
+
+// Hard Question 4: File Handling + DMA (malloc) + Functions (Update/Filter Record)
+// Scenario: FAST Lab Exam Attendance & Marks Processor
+// Ek file "students_raw.txt" mein pehle se kuch students ka record mojood hai (ya pehle program ke zariye n records write karein): RollNo, Full Name, aur Marks. Aapko un mein grace marks add karke nayi file mein save karna hai.
+
+// Requirements:
+// Ek struct Record banayein: int roll;, char name[30];, float marks;.
+
+// main() mein user se n lein, malloc se dynamic array banayein, n students ka data input lein (scanf(" %[^\n]", ...) se full name), aur "students_raw.txt" mein comma-separated (%d,%s,%.2f\n) save karein.
+
+// void processAndSavePassed(int n):
+
+// "students_raw.txt" ko read mode ("r") mein khole aur "passed_students.txt" ko write mode ("w") mein khole.
+
+// File se har record parhte waqt agar kisi student ke marks 45.0 se 49.9 ke darmiyan hon, to usay grace marks de kar 50.0 kar dein.
+
+// Sirf un students ko "passed_students.txt" mein likhein jinke final marks >= 50.0 hain.
+
+// main() mein "passed_students.txt" ko read karke screen par saare passed students print karein aur dynamic memory free() karein.
